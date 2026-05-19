@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Matru-Sneh Health</string>
+    <string name="onboarding_title">Welcome to Matru-Sneh</string>
+    <string name="onboarding_desc">Your pocket guide for a healthy pregnancy.</string>
+    <string name="mother_name_hint">Mother\'s Name</string>
+    <string name="pregnancy_start_date">Pregnancy Start Date</string>
+    <string name="expected_delivery_date">Expected Delivery Date</string>
+    <string name="preferred_language">Preferred Language</string>
+    <string name="home_dashboard">Dashboard</string>
+    <string name="kick_counter">Kick Counter</string>
+    <string name="nutrition_tracker">Nutrition Tracker</string>
+    <string name="growth_updates">Growth Updates</string>
+    <string name="reminders">Reminders</string>
+    <string name="danger_signs">Danger Signs</string>
+    <string name="reports">Reports</string>
+    <string name="emergency_alert">EMERGENCY ALERT</string>
+</resources>

@@ -1,0 +1,22 @@
+R_DEF: Internal format may change without notice
+local
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+string danger_signs
+string emergency_alert
+string expected_delivery_date
+string growth_updates
+string home_dashboard
+string kick_counter
+string mother_name_hint
+string nutrition_tracker
+string onboarding_desc
+string onboarding_title
+string preferred_language
+string pregnancy_start_date
+string reminders
+string reports
+style Theme.MatruSnehHealth

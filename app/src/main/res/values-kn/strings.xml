@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">ಮಾತೃ-ಸ್ನೇಹ ಆರೋಗ್ಯ</string>
+    <string name="onboarding_title">ಮಾತೃ-ಸ್ನೇಹಕ್ಕೆ ಸ್ವಾಗತ</string>
+    <string name="onboarding_desc">ಆರೋಗ್ಯಕರ ಗರ್ಭಧಾರಣೆಗಾಗಿ ನಿಮ್ಮ ಪಾಕೆಟ್ ಮಾರ್ಗದರ್ಶಿ.</string>
+    <string name="mother_name_hint">ತಾಯಿಯ ಹೆಸರು</string>
+    <string name="pregnancy_start_date">ಗರ್ಭಧಾರಣೆ ಪ್ರಾರಂಭದ ದಿನಾಂಕ</string>
+    <string name="expected_delivery_date">ನಿರೀಕ್ಷಿತ ವಿತರಣಾ ದಿನಾಂಕ</string>
+    <string name="preferred_language">ಆದ್ಯತೆಯ ಭಾಷೆ</string>
+    <string name="home_dashboard">ಡ್ಯಾಶ್‌ಬೋರ್ಡ್</string>
+    <string name="kick_counter">ಕಿಕ್ ಕೌಂಟರ್</string>
+    <string name="nutrition_tracker">ಪೌಷ್ಟಿಕಾಂಶ ಟ್ರ್ಯಾಕರ್</string>
+    <string name="growth_updates">ಬೆಳವಣಿಗೆಯ ನವೀಕರಣಗಳು</string>
+    <string name="reminders">ಜ್ಞಾಪನೆಗಳು</string>
+    <string name="danger_signs">ಅಪಾಯದ ಲಕ್ಷಣಗಳು</string>
+    <string name="reports">ವರದಿಗಳು</string>
+    <string name="emergency_alert">ತುರ್ತು ಎಚ್ಚರಿಕೆ</string>
+</resources>
